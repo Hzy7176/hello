@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="가톨릭대학교 경영학과 학조빈(HAO ZHAOYUN)의 개인 포트폴리오">
+  <meta name="theme-color" content="#10152d">
+  <title>HAO ZHAOYUN | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1022;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.13);--text:#f7f8ff;--muted:#aab2ce;--cyan:#6ee7f5;--violet:#a78bfa;--pink:#ff8fc7;--gold:#ffd77a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 82% 12%,#29235b 0,transparent 27%),radial-gradient(circle at 12% 55%,#123d59 0,transparent 28%),var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 90%);z-index:-1}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font:800 20px Outfit,sans-serif;letter-spacing:.08em}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--cyan)}
+    .hero{min-height:calc(100vh - 82px);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:36px;padding:70px 0 88px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--cyan)}
+    h1{font:800 clamp(48px,7vw,82px)/.98 Outfit,sans-serif;letter-spacing:-.055em;margin:22px 0 12px}
+    h1 .accent{background:linear-gradient(100deg,var(--cyan),#b9a2ff 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .krname{font-size:19px;color:#d9def1;letter-spacing:.1em;margin:0 0 22px}
+    .intro{max-width:550px;color:var(--muted);line-height:1.95;font-size:15px;word-break:keep-all}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 30px}.chip{padding:9px 13px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.045);font-size:12px;color:#dfe6ff}
+    .cta{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:12px;background:linear-gradient(100deg,#6ee7f5,#a78bfa);color:#10152d;font-weight:800;font-size:13px;box-shadow:0 10px 35px #6ee7f52b;transition:.25s}.cta:hover{transform:translateY(-3px);box-shadow:0 14px 38px #6ee7f55c}
+    .visual{position:relative;min-height:500px;display:grid;place-items:center;perspective:1000px}
+    .orbit{position:absolute;width:min(440px,90%);aspect-ratio:1;border:1px solid #9da8ff40;border-radius:50%;animation:spin 28s linear infinite}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #6ee7f550;border-radius:50%;inset:32px}.orbit:after{inset:68px;border-color:#ff8fc750}
+    .orb-dot{position:absolute;width:13px;height:13px;border-radius:50%;background:var(--cyan);box-shadow:0 0 22px var(--cyan);top:12%;left:20%}
+    .studio{position:relative;width:min(390px,90%);padding:25px;border:1px solid #ffffff28;border-radius:28px;background:linear-gradient(145deg,#ffffff19,#ffffff07);backdrop-filter:blur(18px);box-shadow:0 30px 90px #0007;transform-style:preserve-3d;animation:tilt 7s ease-in-out infinite}
+    .studio-head{display:flex;justify-content:space-between;align-items:center;color:#d8e2ff;font:600 11px Outfit,sans-serif;letter-spacing:.12em}
+    .live{display:flex;align-items:center;gap:6px;color:#8ff5cf}.live i{width:6px;height:6px;border-radius:50%;background:#8ff5cf;box-shadow:0 0 10px #8ff5cf}
+    .dora-wrap{height:245px;display:grid;place-items:center;position:relative;overflow:hidden}
+    .dora-wrap:before{content:"";position:absolute;width:205px;height:205px;border-radius:50%;background:radial-gradient(circle,#6ee7f566,transparent 68%);filter:blur(8px)}
+    .dora-img{position:relative;width:205px;height:220px;object-fit:contain;filter:drop-shadow(0 16px 18px #0007);animation:bob 3.2s ease-in-out infinite}
+    .studio-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mini{padding:12px 9px;border-radius:13px;background:#10172fbd;border:1px solid #ffffff12}.mini b{display:block;font:700 20px Outfit,sans-serif;color:var(--cyan)}.mini small{font-size:10px;color:var(--muted)}
+    .float-tag{position:absolute;padding:10px 13px;border:1px solid #ffffff26;border-radius:12px;background:#171d39d9;backdrop-filter:blur(12px);font:600 11px Outfit,sans-serif;color:#e7eaff;box-shadow:0 12px 28px #0004;animation:float 4s ease-in-out infinite}
+    .tag-a{top:13%;right:0}.tag-b{bottom:15%;left:-1%;animation-delay:-2s}.tag-c{bottom:5%;right:5%;animation-delay:-1s;color:var(--gold)}
+    section{padding:82px 0}.section-kicker{font:600 11px Outfit,sans-serif;color:var(--cyan);letter-spacing:.2em;text-transform:uppercase}.section-title{font-size:32px;margin:12px 0 15px;letter-spacing:-.04em}.section-desc{color:var(--muted);line-height:1.8;max-width:650px;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}.glass{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:25px;backdrop-filter:blur(12px)}.glass h3{font-size:16px;margin:0 0 13px}.glass p{font-size:13px;line-height:1.9;color:var(--muted);margin:0}
+    .skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.skill{font-size:12px;padding:8px 11px;border-radius:8px;background:#ffffff0d;color:#e4e9ff;border:1px solid #ffffff12}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.stat{padding:20px;border-radius:16px;background:linear-gradient(145deg,#6ee7f511,#a78bfa12);border:1px solid #ffffff14}.stat strong{font:700 27px Outfit,sans-serif;color:var(--cyan);display:block}.stat span{font-size:11px;color:var(--muted)}
+    .interest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.interest{min-height:170px}.interest .emoji{font-size:27px}.interest h3{margin:14px 0 8px;font-size:15px}.interest p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+    footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(42px) rotateX(5deg);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0) rotateX(0)}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes tilt{0%,100%{transform:rotate(-2deg) rotateY(-5deg)}25%{transform:rotate(28deg) rotateY(9deg)}50%{transform:rotate(-3deg) rotateY(5deg)}75%{transform:rotate(-28deg) rotateY(-8deg)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:60px 0 55px;gap:20px}.visual{min-height:420px}.studio{width:min(360px,86%)}.tag-a{right:2%}.tag-b{left:1%}.about-grid{grid-template-columns:1fr}.interest-grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:15px 11px}.stat strong{font-size:23px}section{padding:62px 0}footer{flex-direction:column}}
+    @media(max-width:430px){.wrap{width:calc(100% - 32px)}nav{height:70px}.brand{font-size:16px}.navlinks{gap:9px}.navlinks a{font-size:10px}.visual{min-height:385px}.dora-wrap{height:215px}.dora-img{width:180px;height:200px}.studio{padding:19px}.float-tag{font-size:10px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">HAO<span>.</span> PORTFOLIO</a>
+      <div class="navlinks"><a href="#about">소개</a><a href="#skills">역량</a><a href="#interest">관심사</a></div>
+    </nav>
+
+    <main id="home" class="hero">
+      <div>
+        <div class="eyebrow">MY PERSONAL PORTFOLIO</div>
+        <h1>HAO<br><span class="accent">ZHAOYUN</span></h1>
+        <p class="krname">학조빈 · 郝曌贇</p>
+        <p class="intro">안녕하세요! 가톨릭대학교 경영학과에 재학 중인 학조빈입니다. 저는 밝고 긍정적인 성격으로 새로운 사람들과 소통하는 것을 좋아하며, 운동을 통해 도전 정신과 꾸준함을 키우고 있습니다. 다양한 경험을 배우고 이를 실제 문제 해결과 성장으로 연결하는 사람이 되고 싶습니다.</p>
+        <div class="chips"><span class="chip">🎓 가톨릭대학교</span><span class="chip">📊 경영학 전공</span><span class="chip">⚡ 긍정적인 에너지</span><span class="chip">🏃 스포츠 & 액티브 라이프</span></div>
+        <a class="cta" href="#about">저를 더 알아보기 <span>↗</span></a>
+      </div>
+
+      <div class="visual" aria-label="데이터 스튜디오 일러스트">
+        <div class="orbit"><span class="orb-dot"></span></div>
+        <div class="studio">
+          <div class="studio-head"><span>PERSONAL DATA STUDIO</span><span class="live"><i></i> ONLINE</span></div>
+          <div class="dora-wrap">
+            <img class="dora-img" src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" alt="도라에몽 캐릭터" onerror="this.style.display='none';document.getElementById('doraFallback').style.display='grid'">
+            <div id="doraFallback" style="display:none;position:relative;width:175px;height:175px;border-radius:50%;background:linear-gradient(145deg,#54d8f0,#1676c7);border:8px solid #dffaff;box-shadow:inset 0 -12px 0 #1265a7;place-items:center;color:white;font-size:60px">🤖</div>
+          </div>
+          <div class="studio-foot">
+            <div class="mini"><b>01</b><small>CREATIVITY</small></div>
+            <div class="mini"><b>02</b><small>TEAMWORK</small></div>
+            <div class="mini"><b>03</b><small>CHALLENGE</small></div>
+          </div>
+        </div>
+        <div class="float-tag tag-a">✦ DATA & IDEAS</div>
+        <div class="float-tag tag-b">GOOD VIBES ONLY ☺</div>
+        <div class="float-tag tag-c">LEVEL UP ↑</div>
+      </div>
+    </main>
+
+    <section id="about" class="reveal">
+      <div class="section-kicker">01 / ABOUT ME</div>
+      <h2 class="section-title">저는 이런 사람입니다.</h2>
+      <p class="section-desc">긍정적인 태도와 실행력을 바탕으로 사람들과 함께 배우고 성장하는 것을 중요하게 생각합니다.</p>
+      <div class="about-grid">
+        <article class="glass">
+          <h3>🌟 성격 및 강점</h3>
+          <p>저는 밝고 적극적인 성격으로 낯선 환경에서도 빠르게 적응하고 먼저 소통하려고 노력합니다. 맡은 일은 책임감을 가지고 끝까지 해내며, 어려운 상황에서도 긍정적으로 해결 방법을 찾는 편입니다.</p>
+        </article>
+        <article class="glass">
+          <h3>🎯 앞으로의 목표</h3>
+          <p>경영학을 공부하며 조직 운영, 마케팅, 글로벌 비즈니스에 대한 이해를 넓히고 싶습니다. 다양한 팀 프로젝트와 경험을 통해 협업 능력과 실무 역량을 발전시키는 것이 목표입니다.</p>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>01</strong><span>긍정적인 커뮤니케이션</span></div>
+        <div class="stat"><strong>02</strong><span>꾸준한 도전과 실행</span></div>
+        <div class="stat"><strong>03</strong><span>협력과 책임감</span></div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="section-kicker">02 / MY STRENGTHS</div>
+      <h2 class="section-title">제가 가진 역량</h2>
+      <p class="section-desc">학업과 일상 속에서 계속 발전시키고 있는 저의 핵심 역량입니다.</p>
+      <div class="glass" style="margin-top:28px">
+        <h3>Core Competencies</h3>
+        <div class="skill-list">
+          <span class="skill">의사소통 능력</span><span class="skill">팀워크 및 협업</span><span class="skill">문제 해결 능력</span><span class="skill">빠른 적응력</span><span class="skill">책임감과 성실함</span><span class="skill">시간 관리</span><span class="skill">도전 정신</span><span class="skill">긍정적인 태도</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="interest" class="reveal">
+      <div class="section-kicker">03 / MY INTERESTS</div>
+      <h2 class="section-title">제가 좋아하는 것들</h2>
+      <div class="interest-grid">
+        <article class="glass interest"><div class="emoji">🏀</div><h3>운동과 스포츠</h3><p>운동을 통해 체력뿐 아니라 끈기와 도전 정신을 기르고, 목표를 향해 꾸준히 노력하는 습관을 만듭니다.</p></article>
+        <article class="glass interest"><div class="emoji">🤝</div><h3>사람들과의 소통</h3><p>새로운 사람을 만나고 서로 다른 생각을 나누며 함께 결과를 만들어 가는 과정을 좋아합니다.</p></article>
+        <article class="glass interest"><div class="emoji">🚀</div><h3>새로운 경험과 성장</h3><p>익숙한 것에 머무르기보다 새로운 분야에 도전하고, 경험을 통해 한 단계씩 성장하고 싶습니다.</p></article>
+      </div>
+    </section>
+
+    <footer><span>© 2026 HAO ZHAOYUN · PERSONAL PORTFOLIO</span><span>가톨릭대학교 경영학과 · 학조빈</span></footer>
+  </div>
+  <script>
+    // 스크롤 진행도에 따라 등장 효과와 스튜디오의 움직임을 강화합니다.
+    const revealItems = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
+    }, {threshold: 0.12});
+    revealItems.forEach(item => observer.observe(item));
+
+    const studio = document.querySelector('.studio');
+    let ticking = false;
+    function moveStudio() {
+      const scrollY = window.scrollY || 0;
+      const max = Math.min(scrollY / 900, 1);
+      const angle = Math.sin(scrollY / 170) * (8 + max * 22);
+      const lift = Math.sin(scrollY / 120) * (5 + max * 14);
+      studio.style.setProperty('--scroll-angle', angle + 'deg');
+      studio.style.transform = `rotate(${angle}deg) translateY(${lift}px)`;
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) { window.requestAnimationFrame(moveStudio); ticking = true; }
+    }, {passive:true});
+    moveStudio();
+  </script>
+</body>
+</html>
